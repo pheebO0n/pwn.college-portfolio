@@ -41,7 +41,8 @@ def main():
             solved_count = 0
             for ch in challenges:
                 ch_name = ch.get("name") or ch.get("id") or "unknown"
-                solved = bool(ch.get("solved_by_me") or ch.get("solved") or False)
+                ch_id = ch.get("id")
+                solved = bool(ch_id in solved_ids) if ch_id else bool(ch.get("solved_by_me") or ch.get("solved"))
                 if solved:
                     solved_count += 1
                 challenge_list.append({"name": ch_name, "solved": solved})
