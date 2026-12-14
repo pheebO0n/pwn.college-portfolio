@@ -1,6 +1,6 @@
 # pwn.college Progress Portfolio
 
-Live dashboard: https://pheebO0.github.io/pwn.college-portfolio/
+Live dashboard: https://pheebO0n.github.io/pwn.college-portfolio/
 
 Automated progress tracker for my [ureika2718](https://pwn.college) journey.
 
