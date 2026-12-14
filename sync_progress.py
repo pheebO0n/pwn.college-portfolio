@@ -15,7 +15,7 @@ def get_dojo_names(client):
         if isinstance(d, str):
             names.append(d)
         elif isinstance(d, dict):
-            names.append(d.get("id") or d.get("name"))
+            names.append(d.get("name") or d.get("id"))
     return names
 
 
