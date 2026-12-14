@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>pwn.college Progress</title>
+  <style>
+    :root { color-scheme: light dark; }
+    * { box-sizing: border-box; }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      max-width: 1000px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+      line-height: 1.5;
+    }
+    h1 { border-bottom: 2px solid currentColor; padding-bottom: 0.5rem; }
+    .summary { display: flex; gap: 1rem; flex-wrap: wrap; margin: 1.5rem 0; }
+    .stat {
+      padding: 1rem 1.5rem;
+      border: 1px solid #8884;
+      border-radius: 8px;
+      flex: 1;
+      min-width: 140px;
+    }
+    .stat-value { font-size: 2rem; font-weight: 700; color: #1a7f37; }
+    .stat-label { font-size: 0.85rem; opacity: 0.75; text-transform: uppercase; letter-spacing: 0.05em; }
+    .dojo {
+      margin: 2rem 0;
+      border: 1px solid #8884;
+      border-radius: 8px;
+      padding: 1rem 1.25rem;
+    }
+    .dojo h2 { margin-top: 0; display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 0.5rem; }
+    .module { margin: 1rem 0; }
+    .module h3 { margin-bottom: 0.5rem; display: flex; justify-content: space-between; align-items: baseline; }
+    .pct { font-weight: 600; color: #1a7f37; }
+    .bar { height: 6px; background: #8883; border-radius: 3px; overflow: hidden; margin-bottom: 0.75rem; }
+    .bar > div { height: 100%; background: #1a7f37; transition: width 0.3s ease; }
+    .challenges { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 0.4rem; }
+    .challenges li {
+      padding: 0.2rem 0.6rem;
+      border-radius: 4px;
+      font-size: 0.85rem;
+      background: #8882;
+    }
+    .challenges li.solved { background: #1a7f3722; color: #1a7f37; font-weight: 500; }
+    .timestamp { opacity: 0.6; font-size: 0.85rem; margin-top: 3rem; text-align: center; }
+    .error { color: #b00; padding: 1rem; border: 1px solid #b004; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <h1>pwn.college Progress</h1>
+  <div id="summary" class="summary"></div>
+  <div id="content">Loading…</div>
+  <div id="timestamp" class="timestamp"></div>
+
+  <script>
+    fetch('progress.json')
+      .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(data => render(data))
+      .catch(err => {
+        document.getElementById('content').innerHTML =
+          `<div class="error">Failed to load progress.json (${err.message}). The workflow may not have run yet.</div>`;
+      });
+
+    function render(data) {
+      const content = document.getElementById('content');
+      const summary = document.getElementById('summary');
+      content.innerHTML = '';
+      summary.innerHTML = '';
+
+      let totalSolved = 0, totalChallenges = 0;
+
+      data.dojos.forEach(dojo => {
+        const dSolved = dojo.modules.reduce((s, m) => s + m.solved, 0);
+        const dTotal = dojo.modules.reduce((s, m) => s + m.total, 0);
+        totalSolved += dSolved;
+        totalChallenges += dTotal;
+
+        const pct = dTotal ? Math.round((dSolved / dTotal) * 100) : 0;
+        const dojoEl = document.createElement('div');
+        dojoEl.className = 'dojo';
+        dojoEl.innerHTML = `
+          <h2>${escapeHtml(dojo.name)} <span class="pct">${dSolved}/${dTotal} (${pct}%)</span></h2>
+          <div class="bar"><div style="width:${pct}%"></div></div>
+        `;
+
+        dojo.modules.forEach(mod => {
+          const modPct = mod.total ? Math.round((mod.solved / mod.total) * 100) : 0;
+          const modEl = document.createElement('div');
+          modEl.className = 'module';
+          modEl.innerHTML = `
+            <h3>${escapeHtml(mod.name)} <span class="pct">${mod.solved}/${mod.total}</span></h3>
+            <div class="bar"><div style="width:${modPct}%"></div></div>
+            <ul class="challenges">
+              ${mod.challenges.map(c => `
+                <li class="${c.solved ? 'solved' : ''}">${c.solved ? '✓' : '○'} ${escapeHtml(c.name)}</li>
+              `).join('')}
+            </ul>
+          `;
+          dojoEl.appendChild(modEl);
+        });
+
+        content.appendChild(dojoEl);
+      });
+
+      const overallPct = totalChallenges ? Math.round((totalSolved / totalChallenges) * 100) : 0;
+      summary.innerHTML = `
+        <div class="stat"><div class="stat-value">${totalSolved}</div><div class="stat-label">Challenges Solved</div></div>
+        <div class="stat"><div class="stat-value">${totalChallenges}</div><div class="stat-label">Total Available</div></div>
+        <div class="stat"><div class="stat-value">${overallPct}%</div><div class="stat-label">Completion</div></div>
+        <div class="stat"><div class="stat-value">${data.dojos.length}</div><div class="stat-label">Dojos</div></div>
+      `;
+
+      document.getElementById('timestamp').textContent =
+        `Last updated: ${new Date(data.generated_at).toLocaleString()}`;
+    }
+
+    function escapeHtml(s) {
+      return String(s).replace(/[&<>"']/g, c => ({
+        '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+      }[c]));
+    }
+  </script>
+</body>
+</html>
