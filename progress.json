@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-14T18:37:26.218710+00:00",
+  "generated_at": "2026-12-14T19:11:17.434719+00:00",
   "dojos": [
     {
-      "name": "cse365-f2026",
+      "name": "CSE 365 - Fall 2026",
       "modules": [
         {
           "name": "Module 1",
-          "solved": 0,
+          "solved": 7,
           "total": 151,
           "challenges": [
             {
@@ -71,15 +71,15 @@
             },
             {
               "name": "Intro to Commands",
-              "solved": false
+              "solved": true
             },
             {
               "name": "Intro to Arguments",
-              "solved": false
+              "solved": true
             },
             {
               "name": "Command History",
-              "solved": false
+              "solved": true
             },
             {
               "name": "LECTURE: The File System",
@@ -87,19 +87,19 @@
             },
             {
               "name": "The Root",
-              "solved": false
+              "solved": true
             },
             {
               "name": "Program and absolute paths",
-              "solved": false
+              "solved": true
             },
             {
               "name": "Position thy self",
-              "solved": false
+              "solved": true
             },
             {
               "name": "Position elsewhere",
-              "solved": false
+              "solved": true
             },
             {
               "name": "implicit relative paths, from /",
@@ -2406,11 +2406,11 @@
       ]
     },
     {
-      "name": "cse365-2026-summer",
+      "name": "CSE 365 - Summer 2026",
       "modules": [
         {
           "name": "Module 1",
-          "solved": 0,
+          "solved": 7,
           "total": 150,
           "challenges": [
             {
@@ -2471,15 +2471,15 @@
             },
             {
               "name": "Intro to Commands",
-              "solved": false
+              "solved": true
             },
             {
               "name": "Intro to Arguments",
-              "solved": false
+              "solved": true
             },
             {
               "name": "Command History",
-              "solved": false
+              "solved": true
             },
             {
               "name": "LECTURE: The File System",
@@ -2487,19 +2487,19 @@
             },
             {
               "name": "The Root",
-              "solved": false
+              "solved": true
             },
             {
               "name": "Program and absolute paths",
-              "solved": false
+              "solved": true
             },
             {
               "name": "Position thy self",
-              "solved": false
+              "solved": true
             },
             {
               "name": "Position elsewhere",
-              "solved": false
+              "solved": true
             },
             {
               "name": "implicit relative paths, from /",
@@ -4654,7 +4654,7 @@
       ]
     },
     {
-      "name": "cse466-f2025",
+      "name": "CSE 466 - Fall 2025",
       "modules": [
         {
           "name": "Introduction",
@@ -5769,7 +5769,7 @@
       ]
     },
     {
-      "name": "cse466-f2026",
+      "name": "CSE 466 - Fall 2026",
       "modules": [
         {
           "name": "Introduction",
@@ -6930,7 +6930,7 @@
       ]
     },
     {
-      "name": "cse598-asow-f2026",
+      "name": "CSE 598 ASOW - Fall 2026",
       "modules": [
         {
           "name": "Introduction to Web Security",
@@ -7382,7 +7382,7 @@
       ]
     },
     {
-      "name": "cse598-avr-f2024",
+      "name": "CSE 598 AVR - Fall 2024",
       "modules": [
         {
           "name": "Introduction to ARM",
@@ -7684,7 +7684,7 @@
       ]
     },
     {
-      "name": "cse598-avr-f2025",
+      "name": "CSE 598 - AVR - Fall 2025",
       "modules": [
         {
           "name": "Knowledge Check",
@@ -7706,7 +7706,7 @@
       ]
     },
     {
-      "name": "reversing-hell",
+      "name": "CSE 598 Rev&PA - Fall 2025",
       "modules": [
         {
           "name": "Welcome",
@@ -8207,7 +8207,7 @@
       ]
     },
     {
-      "name": "cse598-se-s2025",
+      "name": "CSE 598 - Spring 2025",
       "modules": [
         {
           "name": "Exploitation Primitives",
@@ -8689,7 +8689,7 @@
       ]
     },
     {
-      "name": "example",
+      "name": "Example Dojo",
       "modules": [
         {
           "name": "Hello",
@@ -8750,7 +8750,7 @@
       ]
     },
     {
-      "name": "example-import",
+      "name": "Example Import Dojo",
       "modules": [
         {
           "name": "Hello",
@@ -8785,11 +8785,11 @@
       ]
     },
     {
-      "name": "advanced-web-security",
+      "name": "Advanced Web Security",
       "modules": []
     },
     {
-      "name": "cse365-2025-summer",
+      "name": "CSE 365 - 2025 Summer",
       "modules": [
         {
           "name": "Module 1: Lectures",
@@ -8828,7 +8828,7 @@
         },
         {
           "name": "Module 1: Challenges",
-          "solved": 0,
+          "solved": 6,
           "total": 93,
           "challenges": [
             {
@@ -8869,27 +8869,27 @@
             },
             {
               "name": "Hello Hello",
-              "solved": false
+              "solved": true
             },
             {
               "name": "Hello Helloworld",
-              "solved": false
+              "solved": true
             },
             {
               "name": "Paths Root",
-              "solved": false
+              "solved": true
             },
             {
               "name": "Paths Absolute",
-              "solved": false
+              "solved": true
             },
             {
               "name": "Paths Absolute Cwd",
-              "solved": false
+              "solved": true
             },
             {
               "name": "Paths Absolute Cwd 2",
-              "solved": false
+              "solved": true
             },
             {
               "name": "Paths Absolute Cwd 3",
@@ -10874,7 +10874,7 @@
       ]
     },
     {
-      "name": "cse365-f2023",
+      "name": "CSE 365 - Fall 2023",
       "modules": [
         {
           "name": "Talking Web",
@@ -11686,36 +11686,36 @@
       ]
     },
     {
-      "name": "cse365-f2024",
+      "name": "CSE 365 - Fall 2024",
       "modules": [
         {
           "name": "Linux Luminarium",
-          "solved": 0,
+          "solved": 6,
           "total": 84,
           "challenges": [
             {
               "name": "Intro to Commands",
-              "solved": false
+              "solved": true
             },
             {
               "name": "Intro to Arguments",
-              "solved": false
+              "solved": true
             },
             {
               "name": "The Root",
-              "solved": false
+              "solved": true
             },
             {
               "name": "Program and absolute paths",
-              "solved": false
+              "solved": true
             },
             {
               "name": "Position thy self",
-              "solved": false
+              "solved": true
             },
             {
               "name": "Position elsewhere",
-              "solved": false
+              "solved": true
             },
             {
               "name": "Position yet elsewhere",
@@ -13077,11 +13077,11 @@
       ]
     },
     {
-      "name": "cse365-f2025",
+      "name": "CSE 365 - Fall 2025",
       "modules": [
         {
           "name": "Module 1",
-          "solved": 0,
+          "solved": 7,
           "total": 148,
           "challenges": [
             {
@@ -13146,15 +13146,15 @@
             },
             {
               "name": "Intro to Commands",
-              "solved": false
+              "solved": true
             },
             {
               "name": "Intro to Arguments",
-              "solved": false
+              "solved": true
             },
             {
               "name": "Command History",
-              "solved": false
+              "solved": true
             },
             {
               "name": "LECTURE: The File System",
@@ -13162,19 +13162,19 @@
             },
             {
               "name": "The Root",
-              "solved": false
+              "solved": true
             },
             {
               "name": "Program and absolute paths",
-              "solved": false
+              "solved": true
             },
             {
               "name": "Position thy self",
-              "solved": false
+              "solved": true
             },
             {
               "name": "Position elsewhere",
-              "solved": false
+              "solved": true
             },
             {
               "name": "implicit relative paths, from /",
@@ -15126,7 +15126,7 @@
       ]
     },
     {
-      "name": "cse365-s2023",
+      "name": "CSE 365 - Spring 2023",
       "modules": [
         {
           "name": "Talking Web",
@@ -15855,7 +15855,7 @@
       ]
     },
     {
-      "name": "cse365-s2024",
+      "name": "CSE 365 - Spring 2024",
       "modules": [
         {
           "name": "Talking Web",
@@ -16695,7 +16695,7 @@
       ]
     },
     {
-      "name": "cse365-s2025",
+      "name": "CSE 365 - Spring 2025",
       "modules": [
         {
           "name": "Module 1: Lectures",
@@ -16734,7 +16734,7 @@
         },
         {
           "name": "Module 1: Challenges",
-          "solved": 0,
+          "solved": 6,
           "total": 92,
           "challenges": [
             {
@@ -16771,27 +16771,27 @@
             },
             {
               "name": "Hello Hello",
-              "solved": false
+              "solved": true
             },
             {
               "name": "Hello Helloworld",
-              "solved": false
+              "solved": true
             },
             {
               "name": "Paths Root",
-              "solved": false
+              "solved": true
             },
             {
               "name": "Paths Absolute",
-              "solved": false
+              "solved": true
             },
             {
               "name": "Paths Absolute Cwd",
-              "solved": false
+              "solved": true
             },
             {
               "name": "Paths Absolute Cwd 2",
-              "solved": false
+              "solved": true
             },
             {
               "name": "Paths Absolute Cwd 3",
@@ -18820,11 +18820,11 @@
       ]
     },
     {
-      "name": "cse365-s2026",
+      "name": "CSE 365 - Spring 2026",
       "modules": [
         {
           "name": "Module 1",
-          "solved": 0,
+          "solved": 7,
           "total": 153,
           "challenges": [
             {
@@ -18897,15 +18897,15 @@
             },
             {
               "name": "Intro to Commands",
-              "solved": false
+              "solved": true
             },
             {
               "name": "Intro to Arguments",
-              "solved": false
+              "solved": true
             },
             {
               "name": "Command History",
-              "solved": false
+              "solved": true
             },
             {
               "name": "LECTURE: The File System",
@@ -18913,19 +18913,19 @@
             },
             {
               "name": "The Root",
-              "solved": false
+              "solved": true
             },
             {
               "name": "Program and absolute paths",
-              "solved": false
+              "solved": true
             },
             {
               "name": "Position thy self",
-              "solved": false
+              "solved": true
             },
             {
               "name": "Position elsewhere",
-              "solved": false
+              "solved": true
             },
             {
               "name": "implicit relative paths, from /",
@@ -20977,7 +20977,7 @@
       ]
     },
     {
-      "name": "cse365-2024-summer",
+      "name": "CSE 365 - Summer 2024",
       "modules": [
         {
           "name": "Talking Web",
@@ -21817,7 +21817,7 @@
       ]
     },
     {
-      "name": "cse466-f2022",
+      "name": "CSE 466 - Fall 2022",
       "modules": [
         {
           "name": "Introduction",
@@ -23332,7 +23332,7 @@
       ]
     },
     {
-      "name": "cse466-f2023",
+      "name": "CSE 466 - Fall 2023",
       "modules": [
         {
           "name": "Introduction",
@@ -24974,7 +24974,7 @@
       ]
     },
     {
-      "name": "cse466-f2024",
+      "name": "CSE 466 - Fall 2024",
       "modules": [
         {
           "name": "Introduction",
@@ -25951,7 +25951,7 @@
       ]
     },
     {
-      "name": "cse494-s2023",
+      "name": "CSE 494 - Spring 2023",
       "modules": [
         {
           "name": "Return Oriented Programming",
@@ -26665,7 +26665,7 @@
       ]
     },
     {
-      "name": "cse598-s2024",
+      "name": "CSE 598 - Spring 2024",
       "modules": [
         {
           "name": "Systems Security Review",
@@ -27397,7 +27397,7 @@
       ]
     },
     {
-      "name": "playground",
+      "name": "Playground",
       "modules": [
         {
           "name": "Operating Systems",
@@ -27421,7 +27421,7 @@
       ]
     },
     {
-      "name": "cse539-s2025",
+      "name": "CSE 539 - Spring 2025",
       "modules": [
         {
           "name": "Randomness",
@@ -27651,7 +27651,7 @@
       ]
     },
     {
-      "name": "archive",
+      "name": "pwn.college Archives",
       "modules": [
         {
           "name": "Program Interaction",
@@ -28647,7 +28647,7 @@
       ]
     },
     {
-      "name": "acsac-ctfs",
+      "name": "ACSAC CTFs",
       "modules": [
         {
           "name": "ACSAC 2025 CTF Challenges",
@@ -28750,7 +28750,7 @@
       ]
     },
     {
-      "name": "advent-of-pwn",
+      "name": "Advent of Pwn",
       "modules": [
         {
           "name": "Advent of Pwn 2025",
@@ -28865,7 +28865,7 @@
       ]
     },
     {
-      "name": "arm-architecture",
+      "name": "ARM Architecture",
       "modules": [
         {
           "name": "Introduction to ARM",
@@ -28996,7 +28996,7 @@
       ]
     },
     {
-      "name": "cryptomania",
+      "name": "Cryptographic Exploitation",
       "modules": [
         {
           "name": "Introduction",
@@ -29265,7 +29265,7 @@
       ]
     },
     {
-      "name": "ctf-archive",
+      "name": "CTF Archive",
       "modules": [
         {
           "name": "CSAW CTF 2011",
@@ -33251,7 +33251,7 @@
       ]
     },
     {
-      "name": "demo-dojo",
+      "name": "Demo dojo",
       "modules": [
         {
           "name": "cse466-demos",
@@ -33359,7 +33359,7 @@
       ]
     },
     {
-      "name": "intro-to-programming-languages",
+      "name": "Intro to Programming Languages",
       "modules": [
         {
           "name": "LecLabs 1.0 Intro and Linux",
@@ -33426,7 +33426,7 @@
         },
         {
           "name": "Project 1.0 Intro and Linux",
-          "solved": 0,
+          "solved": 7,
           "total": 29,
           "challenges": [
             {
@@ -33435,31 +33435,31 @@
             },
             {
               "name": "Commands",
-              "solved": false
+              "solved": true
             },
             {
               "name": "Command Arguments",
-              "solved": false
+              "solved": true
             },
             {
               "name": "Command History",
-              "solved": false
+              "solved": true
             },
             {
               "name": "The Root Path",
-              "solved": false
+              "solved": true
             },
             {
               "name": "Absolute Paths",
-              "solved": false
+              "solved": true
             },
             {
               "name": "Changing position",
-              "solved": false
+              "solved": true
             },
             {
               "name": "Changing to an Absolute Path",
-              "solved": false
+              "solved": true
             },
             {
               "name": "Relative Paths",
@@ -34551,7 +34551,7 @@
       ]
     },
     {
-      "name": "shell-lin-do",
+      "name": "The Art of the Shell",
       "modules": [
         {
           "name": "The Beginning",
@@ -34811,7 +34811,7 @@
       ]
     },
     {
-      "name": "quarterly-quiz",
+      "name": "The Quarterly Quiz",
       "modules": [
         {
           "name": "KylebotFS",
@@ -34882,7 +34882,7 @@
       ]
     },
     {
-      "name": "windows-warzone",
+      "name": "Windows Warzone",
       "modules": [
         {
           "name": "Windows Crash Course",
@@ -34969,7 +34969,7 @@
       ]
     },
     {
-      "name": "xnu",
+      "name": "XNU Dojo",
       "modules": [
         {
           "name": "Introduction to ARM",
@@ -35260,7 +35260,7 @@
       ]
     },
     {
-      "name": "intro-to-cybersecurity",
+      "name": "Intro to Cybersecurity",
       "modules": [
         {
           "name": "Web Security",
@@ -36046,7 +36046,7 @@
       ]
     },
     {
-      "name": "program-security",
+      "name": "Program Security",
       "modules": [
         {
           "name": "Program Security",
@@ -36734,7 +36734,7 @@
       ]
     },
     {
-      "name": "system-security",
+      "name": "System Security",
       "modules": [
         {
           "name": "Introduction",
@@ -37160,7 +37160,7 @@
       ]
     },
     {
-      "name": "software-exploitation",
+      "name": "Software Exploitation",
       "modules": [
         {
           "name": "Format String Exploits",
@@ -37560,7 +37560,7 @@
       ]
     },
     {
-      "name": "welcome",
+      "name": "Start Here",
       "modules": [
         {
           "name": "Using the Dojo",
@@ -37626,47 +37626,47 @@
       ]
     },
     {
-      "name": "linux-luminarium",
+      "name": "Linux Luminarium",
       "modules": [
         {
           "name": "Hello Hackers",
-          "solved": 0,
+          "solved": 3,
           "total": 3,
           "challenges": [
             {
               "name": "Intro to Commands",
-              "solved": false
+              "solved": true
             },
             {
               "name": "Intro to Arguments",
-              "solved": false
+              "solved": true
             },
             {
               "name": "Command History",
-              "solved": false
+              "solved": true
             }
           ]
         },
         {
           "name": "Pondering Paths",
-          "solved": 0,
+          "solved": 4,
           "total": 8,
           "challenges": [
             {
               "name": "The Root",
-              "solved": false
+              "solved": true
             },
             {
               "name": "Program and absolute paths",
-              "solved": false
+              "solved": true
             },
             {
               "name": "Position thy self",
-              "solved": false
+              "solved": true
             },
             {
               "name": "Position elsewhere",
-              "solved": false
+              "solved": true
             },
             {
               "name": "implicit relative paths, from /",
@@ -38261,7 +38261,7 @@
       ]
     },
     {
-      "name": "computing-101",
+      "name": "Computing 101",
       "modules": [
         {
           "name": "Your First Program",
@@ -38885,7 +38885,7 @@
       ]
     },
     {
-      "name": "fundamentals",
+      "name": "Playing With Programs",
       "modules": [
         {
           "name": "Dealing with Data",
@@ -39382,7 +39382,7 @@
       ]
     },
     {
-      "name": "academy-ctf-v2~020f0262",
+      "name": "Academy CTF v2",
       "modules": [
         {
           "name": "Misc",
@@ -39509,7 +39509,7 @@
       ]
     },
     {
-      "name": "adversarial-ml-dojo~3c016843",
+      "name": "Adversarial Machine Learning Dojo",
       "modules": [
         {
           "name": "Prompt Injection",
@@ -39558,7 +39558,7 @@
       ]
     },
     {
-      "name": "amnesia~cd8ba09d",
+      "name": "Amnesia's Dojo",
       "modules": [
         {
           "name": "Welcome",
@@ -39589,7 +39589,7 @@
       ]
     },
     {
-      "name": "az-ctf-2025~6fbdc1d4",
+      "name": "Arizona CTF 2025",
       "modules": [
         {
           "name": "Linux",
@@ -39721,7 +39721,7 @@
       ]
     },
     {
-      "name": "robwaz-dojo~289c5b68",
+      "name": "ARM Dojo",
       "modules": [
         {
           "name": "Introduction to ARM",
@@ -39793,7 +39793,7 @@
       ]
     },
     {
-      "name": "asuhc~28963ed5",
+      "name": "ASU Hacking Club",
       "modules": [
         {
           "name": "Meeting 1",
@@ -39848,7 +39848,7 @@
       ]
     },
     {
-      "name": "aturt13-dojo~4fac9429",
+      "name": "aturt13 Dojo",
       "modules": [
         {
           "name": "Blind Format String Exploits",
@@ -39980,7 +39980,7 @@
       ]
     },
     {
-      "name": "browser-exploitation~58ea18b0",
+      "name": "Browser Exploitation: A CTF Study Path",
       "modules": [
         {
           "name": "First V8 Bugs: Array OOB to Shellcode",
@@ -40222,7 +40222,7 @@
       ]
     },
     {
-      "name": "chasing-pointers~4d82c710",
+      "name": "Chasing Pointers",
       "modules": [
         {
           "name": "Warm Up",
@@ -40273,7 +40273,7 @@
       ]
     },
     {
-      "name": "computing-101-fr~664d9e66",
+      "name": "Computing 101 (français)",
       "modules": [
         {
           "name": "Votre premier programme (Your First Program)",
@@ -40897,7 +40897,7 @@
       ]
     },
     {
-      "name": "content-injection~24cec712",
+      "name": "Content Injection",
       "modules": [
         {
           "name": "CSV Injection",
@@ -40977,7 +40977,7 @@
       ]
     },
     {
-      "name": "cyberguard-ethical-hacking~10ef1c63",
+      "name": "Cyberguard: Linux Luminarium",
       "modules": [
         {
           "name": "Olá Hackers",
@@ -41612,7 +41612,7 @@
       ]
     },
     {
-      "name": "dc33-dca-dojo~49335f5f",
+      "name": "Defcon 33 Defcon Academy Dojo",
       "modules": [
         {
           "name": "Race Against the Machine",
@@ -41673,7 +41673,7 @@
       ]
     },
     {
-      "name": "codesprouts~a2cb8d41",
+      "name": "Desert CodeSprouts",
       "modules": [
         {
           "name": "Web App",
@@ -41727,7 +41727,7 @@
       ]
     },
     {
-      "name": "districtcon~f1b3d7f0",
+      "name": "DistrictCon pwn.college Challenges",
       "modules": [
         {
           "name": "2025",
@@ -41747,7 +41747,7 @@
       ]
     },
     {
-      "name": "dos-dojo~c41cb03a",
+      "name": "DOS Dojo",
       "modules": [
         {
           "name": "The Great MS-DOS!",
@@ -41806,7 +41806,7 @@
       ]
     },
     {
-      "name": "dsu-cyber-camp~aad191b4",
+      "name": "DSU Cyber Camps",
       "modules": [
         {
           "name": "Using the Dojo",
@@ -42283,7 +42283,7 @@
       ]
     },
     {
-      "name": "fluffy~ea96493b",
+      "name": "Fluffy’s Adventure",
       "modules": [
         {
           "name": "Web Security",
@@ -42456,7 +42456,7 @@
       ]
     },
     {
-      "name": "fundamentals-fr~a70d2608",
+      "name": "Fundamentals (français)",
       "modules": [
         {
           "name": "Traiter les données (Dealing with Data)",
@@ -42953,7 +42953,7 @@
       ]
     },
     {
-      "name": "fuzz~c7f7b8c2",
+      "name": "Fuzz Dojo",
       "modules": [
         {
           "name": "Consent Form",
@@ -43306,7 +43306,7 @@
       ]
     },
     {
-      "name": "gca-ctf~8018193d",
+      "name": "GCA CTF",
       "modules": [
         {
           "name": "Using the Dojo",
@@ -43783,7 +43783,7 @@
       ]
     },
     {
-      "name": "hacker-history~43f7181b",
+      "name": "Hacker History",
       "modules": [
         {
           "name": "BBS",
@@ -43834,7 +43834,7 @@
       ]
     },
     {
-      "name": "hanto-dojo~8c1cc454",
+      "name": "Hanto Dojo",
       "modules": [
         {
           "name": "Lectures",
@@ -44064,7 +44064,7 @@
       ]
     },
     {
-      "name": "honors-dojo~9d345510",
+      "name": "Honors Dojo",
       "modules": [
         {
           "name": "Introduction to IRC Servers",
@@ -44158,7 +44158,7 @@
       ]
     },
     {
-      "name": "honors-dojo~28e0e34e",
+      "name": "Honors Dojo",
       "modules": [
         {
           "name": "Introduction to IRC Servers",
@@ -44221,7 +44221,7 @@
       ]
     },
     {
-      "name": "honors-dojo~ef9ed69f",
+      "name": "Honors Dojo",
       "modules": [
         {
           "name": "Introduction to IRC Servers",
@@ -44315,7 +44315,7 @@
       ]
     },
     {
-      "name": "m0nst3r-dojo~5b4ffee2",
+      "name": "Hunter Dojo",
       "modules": [
         {
           "name": "babyauto",
@@ -44343,7 +44343,7 @@
       ]
     },
     {
-      "name": "hydra~792145b7",
+      "name": "Hydra Dojo",
       "modules": [
         {
           "name": "Hydra",
@@ -44387,7 +44387,7 @@
       ]
     },
     {
-      "name": "imattasdojo~894900d9",
+      "name": "imattas dojo",
       "modules": [
         {
           "name": "PWN and Binary Explotiation",
@@ -44403,7 +44403,7 @@
       ]
     },
     {
-      "name": "intro-forensics~a7d1dc3d",
+      "name": "Intro to Forensics Dojo",
       "modules": [
         {
           "name": "Intro to Forensics",
@@ -44490,7 +44490,7 @@
       ]
     },
     {
-      "name": "intro-re-pwn~5933fc84",
+      "name": "Intro to Reverse Engineering & Binary Exploitation",
       "modules": [
         {
           "name": "C Warmup",
@@ -44683,7 +44683,7 @@
       ]
     },
     {
-      "name": "kalevala~64ddc78a",
+      "name": "Kalevala",
       "modules": [
         {
           "name": "reverse",
@@ -44789,7 +44789,7 @@
       ]
     },
     {
-      "name": "kernel-exercise-collection~433e348b",
+      "name": "Kernel Exercise Collection",
       "modules": [
         {
           "name": "makeway",
@@ -44821,7 +44821,7 @@
       ]
     },
     {
-      "name": "kernel-exploitation~903789f1",
+      "name": "Kernel Exploitation: A CTF Study Path",
       "modules": [
         {
           "name": "Ring 0 Basics: ret2usr",
@@ -45461,7 +45461,7 @@
       ]
     },
     {
-      "name": "kitten-dojo~d5c9bdf3",
+      "name": "Kitten Playground",
       "modules": [
         {
           "name": "Hardware Description Language",
@@ -45477,7 +45477,7 @@
       ]
     },
     {
-      "name": "rehosting~fbf8a0a3",
+      "name": "Linux Firmware Rehosting",
       "modules": [
         {
           "name": "Introduction",
@@ -45555,47 +45555,47 @@
       ]
     },
     {
-      "name": "linux-luminarium-fr~c534d3fd",
+      "name": "Linux Luminarium (français)",
       "modules": [
         {
           "name": "Bonjour, hackers (Hello Hackers)",
-          "solved": 0,
+          "solved": 3,
           "total": 3,
           "challenges": [
             {
               "name": "Introduction aux commandes (Intro to Commands)",
-              "solved": false
+              "solved": true
             },
             {
               "name": "Introduction aux arguments (Intro to Arguments)",
-              "solved": false
+              "solved": true
             },
             {
               "name": "Historique des commandes (Command History)",
-              "solved": false
+              "solved": true
             }
           ]
         },
         {
           "name": "Réfléchir aux chemins (Pondering Paths)",
-          "solved": 0,
+          "solved": 4,
           "total": 8,
           "challenges": [
             {
               "name": "La racine (The Root)",
-              "solved": false
+              "solved": true
             },
             {
               "name": "Programme et chemins absolus (Program and absolute paths)",
-              "solved": false
+              "solved": true
             },
             {
               "name": "Se positionner (Position thy self)",
-              "solved": false
+              "solved": true
             },
             {
               "name": "Se positionner ailleurs (Position elsewhere)",
-              "solved": false
+              "solved": true
             },
             {
               "name": "Chemins relatifs implicites, depuis / (implicit relative paths, from /)",
@@ -46190,7 +46190,7 @@
       ]
     },
     {
-      "name": "linux-lunacy~9b739db1",
+      "name": "Linux Lunacy",
       "modules": [
         {
           "name": "File Descriptors",
@@ -46268,7 +46268,7 @@
       ]
     },
     {
-      "name": "lord-of-osint~9e1a1da1",
+      "name": "Lord of OSINT",
       "modules": [
         {
           "name": "GeoSINT",
@@ -46328,7 +46328,7 @@
       ]
     },
     {
-      "name": "nyitsec-ctf-2026~36e653d5",
+      "name": "NYITSec CTF 2026",
       "modules": [
         {
           "name": "Linux & CLI Quick Start (Optional)",
@@ -46420,7 +46420,7 @@
       ]
     },
     {
-      "name": "pancake-house~e3289d98",
+      "name": "Pancake House",
       "modules": [
         {
           "name": "Cheese",
@@ -46436,7 +46436,7 @@
       ]
     },
     {
-      "name": "privilege-escalation~6d04fe7a",
+      "name": "Privilege Escalation",
       "modules": [
         {
           "name": "SUID",
@@ -48962,7 +48962,7 @@
       ]
     },
     {
-      "name": "program-security-fr~285013f9",
+      "name": "Program Security (français)",
       "modules": [
         {
           "name": "Sécurité des programmes (Program Security)",
@@ -49650,7 +49650,7 @@
       ]
     },
     {
-      "name": "pwndamentals~cfe9c1cb",
+      "name": "Pwndamentals",
       "modules": [
         {
           "name": "Stack Exploitation",
@@ -49856,7 +49856,7 @@
       ]
     },
     {
-      "name": "pwnteras~f25dff24",
+      "name": "PwnTeras",
       "modules": [
         {
           "name": "Escape Room Crash Course",
@@ -49904,7 +49904,7 @@
       ]
     },
     {
-      "name": "pwntools~9b09c9dc",
+      "name": "Pwntools Tutorials",
       "modules": [
         {
           "name": "Pwntools",
@@ -49964,7 +49964,7 @@
       ]
     },
     {
-      "name": "red-team-dojo~a9fb8d5a",
+      "name": "Red Team Dojo",
       "modules": [
         {
           "name": "Infiltration Basics",
@@ -49988,7 +49988,7 @@
       ]
     },
     {
-      "name": "rii-router-dojo~ae00dd3a",
+      "name": "RII Router Dojo",
       "modules": [
         {
           "name": "DIR-868L Emulation and Exploitation",
@@ -50008,7 +50008,7 @@
       ]
     },
     {
-      "name": "spotlight~072ac3dc",
+      "name": "Spotlight",
       "modules": [
         {
           "name": "Official",
@@ -50107,7 +50107,7 @@
       ]
     },
     {
-      "name": "thaw~84f102b7",
+      "name": "The House Always Wins",
       "modules": [
         {
           "name": "Main",
@@ -50155,7 +50155,7 @@
       ]
     },
     {
-      "name": "tyler~93cea8a8",
+      "name": "Tyler's Terrific Trials!",
       "modules": [
         {
           "name": "Path Traversal + SQLi + XSS",
@@ -50224,7 +50224,7 @@
       ]
     },
     {
-      "name": "web-security~f98637a0",
+      "name": "Web Security",
       "modules": [
         {
           "name": "Introduction",
@@ -50515,7 +50515,7 @@
       ]
     },
     {
-      "name": "westworld~d30d9828",
+      "name": "Westworld Dojo",
       "modules": [
         {
           "name": "Westworld",
@@ -50535,7 +50535,7 @@
       ]
     },
     {
-      "name": "x86-exploitation~a6fb34db",
+      "name": "x86 Exploitation",
       "modules": [
         {
           "name": "ELF32 ROP",
