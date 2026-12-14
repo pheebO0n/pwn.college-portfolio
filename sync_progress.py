@@ -91,6 +91,18 @@ def main():
 
         dojos_out.append({"name": dojo_name, "modules": modules_out})
 
+    # --- ONLY ADDED CHECK BELOW ---
+    if os.path.exists("progress.json"):
+        try:
+            with open("progress.json", "r", encoding="utf-8") as f:
+                old_dojos = json.load(f).get("dojos")
+            if old_dojos == dojos_out:
+                print("No progress update")
+                return
+        except Exception:
+            pass
+    # -------------------------------
+
     output = {
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "dojos": dojos_out,
