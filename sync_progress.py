@@ -9,18 +9,18 @@ from pwncollege import PWNClient
 
 
 def get_dojo_names(client):
-    # Use the library's own get_dojos() which handles authentication correctly
-    dojos = client.get_dojos()
-    names = []
+    data = client.do_request("pwncollege_api/v1/dojos").json()
+    dojos = data.get("dojos", [])
+    result = []
     for d in dojos:
         if isinstance(d, str):
-            names.append(d)
+            result.append((d, d))
         elif isinstance(d, dict):
-            names.append(d.get("name") or d.get("id"))
-        else:
-            names.append(str(d))
-    return names
-
+            # 'id' (or 'slug') is used for the API URL, 'name' is for display
+            dojo_id = d.get("id") or d.get("slug") or d.get("name")
+            dojo_name = d.get("name") or dojo_id
+            result.append((dojo_id, dojo_name))
+    return result
 
 def main():
     email = os.environ["PWN_EMAIL"]
@@ -35,17 +35,28 @@ def main():
     })
 
     dojos_out = []
-    for dojo_name in get_dojo_names(client):
+    dojos_data = session.get(
+        "https://pwn.college/pwncollege_api/v1/dojos"
+        ).json().get("dojos", [])
+
+    for d in dojos_data:
+        if isinstance(d, str):
+            dojo_id = d
+            dojo_name = d
+        else:
+            dojo_id = d.get("slug") or d.get("id") or d.get("name")
+            dojo_name = d.get("name") or dojo_id
+
         # Fetch modules using the authenticated session
         r = session.get(
-            f"https://pwn.college/pwncollege_api/v1/dojos/{dojo_name}/modules"
+            f"https://pwn.college/pwncollege_api/v1/dojos/{dojo_id}/modules"
         )
         r.raise_for_status()
         modules = r.json().get("modules", [])
 
         # Fetch solves for this dojo (current user)
         rs = session.get(
-            f"https://pwn.college/pwncollege_api/v1/dojos/{dojo_name}/solves"
+            f"https://pwn.college/pwncollege_api/v1/dojos/{dojo_id}/solves"
         )
         rs.raise_for_status()
         solves = rs.json().get("solves", [])
