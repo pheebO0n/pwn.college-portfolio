@@ -23,6 +23,10 @@ def main():
     email = os.environ["PWN_EMAIL"]
     password = os.environ["PWN_PASSWORD"]
     client = PWNClient(email=email, password=password)
+    client.session.headers.update({
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    })
 
     dojos_out = []
     for dojo_name in get_dojo_names(client):
