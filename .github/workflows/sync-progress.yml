@@ -28,13 +28,18 @@ jobs:
         run: python sync_progress.py
 
       - name: Commit and push
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          OWNER="${{ github.repository_owner }}"
+          USER_ID=$(gh api "users/${OWNER}" --jq .id)
+          git config user.name "${OWNER}"
+          git config user.email "${USER_ID}+${OWNER}@users.noreply.github.com"
+
           git add progress.json
           if git diff --cached --quiet; then
-            echo "No changes to commit"
+            echo "No progress changes — skipping commit"
           else
-            git commit -m "chore: update pwn.college progress"
+            git commit -m "progress: update pwn.college solves"
             git push
           fi
