@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T19:11:17.434719+00:00",
+  "generated_at": "2026-12-16T01:49:35.739791+00:00",
   "dojos": [
     {
       "name": "CSE 365 - Fall 2026",
@@ -50016,43 +50016,43 @@
           "total": 10,
           "challenges": [
             {
-              "name": "Script If",
+              "name": "Scripting with Conditionals",
               "solved": false
             },
             {
-              "name": "Babyarch Speculate",
+              "name": "Baby Spectre 5",
               "solved": false
             },
             {
-              "name": "Level 3 0",
+              "name": "level3.0",
               "solved": false
             },
             {
-              "name": "Level 4",
+              "name": "AES",
               "solved": false
             },
             {
-              "name": "Bracket Absolute",
+              "name": "Matching paths with []",
               "solved": false
             },
             {
-              "name": "Level 1 0",
+              "name": "level1.0",
               "solved": false
             },
             {
-              "name": "Level 16",
+              "name": "level16",
               "solved": false
             },
             {
-              "name": "Decrypt Overflow Sc Ecb W",
+              "name": "ECB-to-Shellcode (easy)",
               "solved": false
             },
             {
-              "name": "Execute",
+              "name": "Executable Files",
               "solved": false
             },
             {
-              "name": "Level 5 1",
+              "name": "level5.1",
               "solved": false
             }
           ]
@@ -50063,19 +50063,19 @@
           "total": 10,
           "challenges": [
             {
-              "name": "P33 Level 03",
+              "name": "P3.3 Level 03 Remove and Add",
               "solved": false
             },
             {
-              "name": "Return Of Admin Pin",
+              "name": "Return of the Admin Pin",
               "solved": false
             },
             {
-              "name": "Level2",
+              "name": "I Dropped My Keys",
               "solved": false
             },
             {
-              "name": "Level 5",
+              "name": "Phishing",
               "solved": false
             },
             {
@@ -50083,23 +50083,23 @@
               "solved": false
             },
             {
-              "name": "Nativity Scene",
+              "name": "S㎩mAndFlags 2020 / Nativity Scene",
               "solved": false
             },
             {
-              "name": "Level 2",
+              "name": "level2",
               "solved": false
             },
             {
-              "name": "A",
+              "name": "Reading Floppies",
               "solved": false
             },
             {
-              "name": "Remember This",
+              "name": "Remember This?",
               "solved": false
             },
             {
-              "name": "Jumps",
+              "name": "Level13",
               "solved": false
             }
           ]
