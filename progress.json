@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T01:49:35.739791+00:00",
+  "generated_at": "2026-12-17T12:14:00.931552+00:00",
   "dojos": [
     {
       "name": "CSE 365 - Fall 2026",
@@ -44849,7 +44849,7 @@
         {
           "name": "Kernel ROP, Pivots and the KPTI Trampoline",
           "solved": 0,
-          "total": 10,
+          "total": 11,
           "challenges": [
             {
               "name": "L3akCTF 2024 / xen",
@@ -44889,6 +44889,10 @@
             },
             {
               "name": "DiceCTF 2025 Quals / oboe",
+              "solved": false
+            },
+            {
+              "name": "DownUnderCTF 2022 / pac (bonus: KPTI)",
               "solved": false
             }
           ]
