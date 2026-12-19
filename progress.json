@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T12:14:00.931552+00:00",
+  "generated_at": "2026-12-19T11:22:10.848994+00:00",
   "dojos": [
     {
       "name": "CSE 365 - Fall 2026",
@@ -50254,9 +50254,9 @@
           ]
         },
         {
-          "name": "Authentication and Access Control",
+          "name": "Access Control",
           "solved": 0,
-          "total": 2,
+          "total": 10,
           "challenges": [
             {
               "name": "To Whom It May Concern",
@@ -50264,6 +50264,38 @@
             },
             {
               "name": "Bring Your Own Cookie",
+              "solved": false
+            },
+            {
+              "name": "Not Yours Truly",
+              "solved": false
+            },
+            {
+              "name": "To Whom It May Not Concern",
+              "solved": false
+            },
+            {
+              "name": "No Strings Attached",
+              "solved": false
+            },
+            {
+              "name": "Random Acts of Attachment",
+              "solved": false
+            },
+            {
+              "name": "Love at First Draft",
+              "solved": false
+            },
+            {
+              "name": "Forward Thinking",
+              "solved": false
+            },
+            {
+              "name": "Parental Controls",
+              "solved": false
+            },
+            {
+              "name": "Re: Incarnation",
               "solved": false
             }
           ]
