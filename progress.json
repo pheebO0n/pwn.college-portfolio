@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T11:22:10.848994+00:00",
+  "generated_at": "2026-12-20T11:29:22.271797+00:00",
   "dojos": [
     {
       "name": "CSE 365 - Fall 2026",
@@ -50256,7 +50256,7 @@
         {
           "name": "Access Control",
           "solved": 0,
-          "total": 10,
+          "total": 11,
           "challenges": [
             {
               "name": "To Whom It May Concern",
@@ -50296,6 +50296,10 @@
             },
             {
               "name": "Re: Incarnation",
+              "solved": false
+            },
+            {
+              "name": "Re: Possession",
               "solved": false
             }
           ]
