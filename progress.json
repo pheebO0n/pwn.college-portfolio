@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T11:29:22.271797+00:00",
+  "generated_at": "2026-12-21T13:58:40.580066+00:00",
   "dojos": [
     {
       "name": "CSE 365 - Fall 2026",
@@ -50020,43 +50020,43 @@
           "total": 10,
           "challenges": [
             {
-              "name": "Scripting with Conditionals",
+              "name": "Detaching and Attaching (tmux)",
               "solved": false
             },
             {
-              "name": "Baby Spectre 5",
+              "name": "level8.0",
               "solved": false
             },
             {
-              "name": "level3.0",
+              "name": "RSA 2",
               "solved": false
             },
             {
-              "name": "AES",
+              "name": "level9",
               "solved": false
             },
             {
-              "name": "Matching paths with []",
+              "name": "implicit relative path",
               "solved": false
             },
             {
-              "name": "level1.0",
+              "name": "chroot-shellcode",
               "solved": false
             },
             {
-              "name": "level16",
+              "name": "Control Hijack (hard)",
               "solved": false
             },
             {
-              "name": "ECB-to-Shellcode (easy)",
+              "name": "Level9.1",
               "solved": false
             },
             {
-              "name": "Executable Files",
+              "name": "Your First Shell Script",
               "solved": false
             },
             {
-              "name": "level5.1",
+              "name": "Spooky Spectre 2",
               "solved": false
             }
           ]
@@ -50067,43 +50067,43 @@
           "total": 10,
           "challenges": [
             {
-              "name": "P3.3 Level 03 Remove and Add",
+              "name": "I/O Saturation",
               "solved": false
             },
             {
-              "name": "Return of the Admin Pin",
+              "name": "Day 12",
               "solved": false
             },
             {
-              "name": "I Dropped My Keys",
+              "name": "Rehosting OpenIPC",
               "solved": false
             },
             {
-              "name": "Phishing",
+              "name": "GOT Problems",
               "solved": false
             },
             {
-              "name": "Spring Hollow",
+              "name": "Return to Userland",
               "solved": false
             },
             {
-              "name": "S㎩mAndFlags 2020 / Nativity Scene",
+              "name": "level95",
               "solved": false
             },
             {
-              "name": "level2",
+              "name": "[MISC] Spiral Trie",
               "solved": false
             },
             {
-              "name": "Reading Floppies",
+              "name": "Zipbombs are so Yesterday",
               "solved": false
             },
             {
-              "name": "Remember This?",
+              "name": "REV - 300 - Maya",
               "solved": false
             },
             {
-              "name": "Level13",
+              "name": "Wiener",
               "solved": false
             }
           ]
