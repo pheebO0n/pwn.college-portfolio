@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T13:20:51.134220+00:00",
+  "generated_at": "2026-12-24T13:04:23.452841+00:00",
   "dojos": [
     {
       "name": "CSE 365 - Fall 2026",
@@ -50260,7 +50260,7 @@
         {
           "name": "Access Control",
           "solved": 0,
-          "total": 11,
+          "total": 13,
           "challenges": [
             {
               "name": "To Whom It May Concern",
@@ -50304,6 +50304,115 @@
             },
             {
               "name": "Re: Possession",
+              "solved": false
+            },
+            {
+              "name": "Permission Slip",
+              "solved": false
+            },
+            {
+              "name": "By the Time You Read This",
+              "solved": false
+            }
+          ]
+        },
+        {
+          "name": "File Handling",
+          "solved": 0,
+          "total": 7,
+          "challenges": [
+            {
+              "name": "One Level Up",
+              "solved": false
+            },
+            {
+              "name": "Double Take",
+              "solved": false
+            },
+            {
+              "name": "Absolutely",
+              "solved": false
+            },
+            {
+              "name": "Trim Reaper",
+              "solved": false
+            },
+            {
+              "name": "Sticky Trickery",
+              "solved": false
+            },
+            {
+              "name": "Slippery Zippery",
+              "solved": false
+            },
+            {
+              "name": "Humpty Dumpty",
+              "solved": false
+            }
+          ]
+        },
+        {
+          "name": "Server-Side Exploitation",
+          "solved": 0,
+          "total": 5,
+          "challenges": [
+            {
+              "name": "Big Type",
+              "solved": false
+            },
+            {
+              "name": "Quote Unquote",
+              "solved": false
+            },
+            {
+              "name": "Redacted",
+              "solved": false
+            },
+            {
+              "name": "Blackout",
+              "solved": false
+            },
+            {
+              "name": "Solitary",
+              "solved": false
+            }
+          ]
+        },
+        {
+          "name": "Denial of Service",
+          "solved": 0,
+          "total": 8,
+          "challenges": [
+            {
+              "name": "Single-threaded",
+              "solved": false
+            },
+            {
+              "name": "Multi-process",
+              "solved": false
+            },
+            {
+              "name": "Slow Read",
+              "solved": false
+            },
+            {
+              "name": "Out of Memory",
+              "solved": false
+            },
+            {
+              "name": "I/O Saturation",
+              "solved": false
+            },
+            {
+              "name": "Domain Expansion",
+              "solved": false
+            },
+            {
+              "name": "ReDoS",
+              "solved": false
+            },
+            {
+              "name": "Shared Resources",
               "solved": false
             }
           ]
@@ -50458,100 +50567,6 @@
             },
             {
               "name": "Impurifier",
-              "solved": false
-            }
-          ]
-        },
-        {
-          "name": "Denial of Service",
-          "solved": 0,
-          "total": 8,
-          "challenges": [
-            {
-              "name": "Single-threaded",
-              "solved": false
-            },
-            {
-              "name": "Multi-process",
-              "solved": false
-            },
-            {
-              "name": "Slow Read",
-              "solved": false
-            },
-            {
-              "name": "Out of Memory",
-              "solved": false
-            },
-            {
-              "name": "I/O Saturation",
-              "solved": false
-            },
-            {
-              "name": "Domain Expansion",
-              "solved": false
-            },
-            {
-              "name": "ReDoS",
-              "solved": false
-            },
-            {
-              "name": "Shared Resources",
-              "solved": false
-            }
-          ]
-        },
-        {
-          "name": "Server-Side Exploitation",
-          "solved": 0,
-          "total": 12,
-          "challenges": [
-            {
-              "name": "Big Type",
-              "solved": false
-            },
-            {
-              "name": "Quote Unquote",
-              "solved": false
-            },
-            {
-              "name": "Redacted",
-              "solved": false
-            },
-            {
-              "name": "Blackout",
-              "solved": false
-            },
-            {
-              "name": "Solitary",
-              "solved": false
-            },
-            {
-              "name": "One Level Up",
-              "solved": false
-            },
-            {
-              "name": "Double Take",
-              "solved": false
-            },
-            {
-              "name": "Absolutely",
-              "solved": false
-            },
-            {
-              "name": "Trim Reaper",
-              "solved": false
-            },
-            {
-              "name": "Sticky Trickery",
-              "solved": false
-            },
-            {
-              "name": "Slippery Zippery",
-              "solved": false
-            },
-            {
-              "name": "Humpty Dumpty",
               "solved": false
             }
           ]
