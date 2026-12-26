@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T13:04:23.452841+00:00",
+  "generated_at": "2026-12-26T12:16:48.457481+00:00",
   "dojos": [
     {
       "name": "CSE 365 - Fall 2026",
@@ -44221,6 +44221,37 @@
               "solved": false
             }
           ]
+        },
+        {
+          "name": "Continuous Integration",
+          "solved": 0,
+          "total": 6,
+          "challenges": [
+            {
+              "name": "The Workflow .yml",
+              "solved": false
+            },
+            {
+              "name": "Build a Binary",
+              "solved": false
+            },
+            {
+              "name": "Build a Binary 2",
+              "solved": false
+            },
+            {
+              "name": "Run a Unit Test",
+              "solved": false
+            },
+            {
+              "name": "Run a Test Suite",
+              "solved": false
+            },
+            {
+              "name": "Upload a Build Artifact",
+              "solved": false
+            }
+          ]
         }
       ]
     },
@@ -44281,37 +44312,6 @@
             },
             {
               "name": "Basic Signature Validation",
-              "solved": false
-            }
-          ]
-        },
-        {
-          "name": "Continuous Integration",
-          "solved": 0,
-          "total": 6,
-          "challenges": [
-            {
-              "name": "The Workflow .yml",
-              "solved": false
-            },
-            {
-              "name": "Build a Binary",
-              "solved": false
-            },
-            {
-              "name": "Build a Binary 2",
-              "solved": false
-            },
-            {
-              "name": "Run a Unit Test",
-              "solved": false
-            },
-            {
-              "name": "Run a Test Suite",
-              "solved": false
-            },
-            {
-              "name": "Upload a Build Artifact",
               "solved": false
             }
           ]
@@ -44680,6 +44680,199 @@
           "challenges": [
             {
               "name": "Read a checksec Report",
+              "solved": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Intro to Reverse Engineering & Binary Exploitation (français)",
+      "modules": [
+        {
+          "name": "Échauffement en C (C Warmup)",
+          "solved": 0,
+          "total": 5,
+          "challenges": [
+            {
+              "name": "Compiler un programme C (Compile a C Program)",
+              "solved": false
+            },
+            {
+              "name": "Types en C (C Types)",
+              "solved": false
+            },
+            {
+              "name": "Pointeurs (Pointers)",
+              "solved": false
+            },
+            {
+              "name": "Chaînes de caractères (Strings)",
+              "solved": false
+            },
+            {
+              "name": "Mémoire (Memory)",
+              "solved": false
+            }
+          ]
+        },
+        {
+          "name": "Bases de l'assembleur (Assembly Basics)",
+          "solved": 0,
+          "total": 7,
+          "challenges": [
+            {
+              "name": "Registres (Registers)",
+              "solved": false
+            },
+            {
+              "name": "Arithmétique (Arithmetic)",
+              "solved": false
+            },
+            {
+              "name": "Boutisme (Endianness)",
+              "solved": false
+            },
+            {
+              "name": "Conditions (Conditionals)",
+              "solved": false
+            },
+            {
+              "name": "Boucles (Loops)",
+              "solved": false
+            },
+            {
+              "name": "Cadres de pile (Stack Frames)",
+              "solved": false
+            },
+            {
+              "name": "Conventions d'appel (Calling Conventions)",
+              "solved": false
+            }
+          ]
+        },
+        {
+          "name": "Regarder à l'intérieur des programmes (Looking Inside Programs)",
+          "solved": 0,
+          "total": 7,
+          "challenges": [
+            {
+              "name": "Trouver des chaînes de caractères (Find Strings)",
+              "solved": false
+            },
+            {
+              "name": "Inspecter la mémoire (Inspect Memory)",
+              "solved": false
+            },
+            {
+              "name": "Inspecter les descripteurs de fichiers (Inspect File Descriptors)",
+              "solved": false
+            },
+            {
+              "name": "Inspecter un arbre de processus (Inspect a Process Tree)",
+              "solved": false
+            },
+            {
+              "name": "Lire le désassemblage avec objdump (Read Disassembly with objdump)",
+              "solved": false
+            },
+            {
+              "name": "Identifier un binaire (Identify a Binary)",
+              "solved": false
+            },
+            {
+              "name": "Tracer les appels de bibliothèque (Trace Library Calls)",
+              "solved": false
+            }
+          ]
+        },
+        {
+          "name": "Rétro-ingénierie (Reverse Engineering)",
+          "solved": 0,
+          "total": 6,
+          "challenges": [
+            {
+              "name": "Un binaire dépouillé de ses symboles (A Stripped Binary)",
+              "solved": false
+            },
+            {
+              "name": "Retrouver une clé XOR (Recover an XOR Key)",
+              "solved": false
+            },
+            {
+              "name": "Suivre plusieurs fonctions (Follow Multiple Functions)",
+              "solved": false
+            },
+            {
+              "name": "Décoder une chaîne de caractères (Decode a String)",
+              "solved": false
+            },
+            {
+              "name": "Observer un programme dans GDB (Observe a Program in GDB)",
+              "solved": false
+            },
+            {
+              "name": "Crackme simple (Simple Crackme)",
+              "solved": false
+            }
+          ]
+        },
+        {
+          "name": "Premier bogue mémoire (Your First Memory Bug), en anglais",
+          "solved": 0,
+          "total": 3,
+          "challenges": [
+            {
+              "name": "Change a Stack Variable",
+              "solved": false
+            },
+            {
+              "name": "Return to win()",
+              "solved": false
+            },
+            {
+              "name": "64-bit Return to win()",
+              "solved": false
+            }
+          ]
+        },
+        {
+          "name": "Shellcode",
+          "solved": 0,
+          "total": 2,
+          "challenges": [
+            {
+              "name": "Tester du shellcode (Test Shellcode)",
+              "solved": false
+            },
+            {
+              "name": "Retour vers du shellcode (Return to Shellcode)",
+              "solved": false
+            }
+          ]
+        },
+        {
+          "name": "Chaînes de format (Format Strings), en anglais",
+          "solved": 0,
+          "total": 2,
+          "challenges": [
+            {
+              "name": "Leak Values from Memory",
+              "solved": false
+            },
+            {
+              "name": "Read a Chosen Address",
+              "solved": false
+            }
+          ]
+        },
+        {
+          "name": "Protections des binaires (Binary Defenses)",
+          "solved": 0,
+          "total": 1,
+          "challenges": [
+            {
+              "name": "Lire un rapport checksec (Read a checksec Report)",
               "solved": false
             }
           ]
@@ -45433,6 +45626,650 @@
         },
         {
           "name": "Capstone: Hardened and Real-World Kernels",
+          "solved": 0,
+          "total": 7,
+          "challenges": [
+            {
+              "name": "hxp CTF 2020 / kernel-rop",
+              "solved": false
+            },
+            {
+              "name": "corCTF 2025 / zenerational-aura",
+              "solved": false
+            },
+            {
+              "name": "idekCTF 2024 / kernel module golf",
+              "solved": false
+            },
+            {
+              "name": "TeamItaly CTF 2023 / kSMS - Secure Message Storage",
+              "solved": false
+            },
+            {
+              "name": "SCTF 2023 / Moonpray",
+              "solved": false
+            },
+            {
+              "name": "WMCTF 2022 / Ubuntu-rev",
+              "solved": false
+            },
+            {
+              "name": "Azure Assassin Alliance CTF 2022 / kkk",
+              "solved": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Kernel Exploitation: A CTF Study Path (français)",
+      "modules": [
+        {
+          "name": "Bases du ring 0 : ret2usr (Ring 0 Basics: ret2usr)",
+          "solved": 0,
+          "total": 4,
+          "challenges": [
+            {
+              "name": "CakeCTF 2022 / welkerme",
+              "solved": false
+            },
+            {
+              "name": "Midnight Sun CTF 2023 Quals / SPD D",
+              "solved": false
+            },
+            {
+              "name": "m0leCon CTF 2020 Teaser / babyk",
+              "solved": false
+            },
+            {
+              "name": "DownUnderCTF 2022 / pac",
+              "solved": false
+            }
+          ]
+        },
+        {
+          "name": "ROP noyau, pivots et trampoline KPTI (Kernel ROP, Pivots and the KPTI Trampoline)",
+          "solved": 0,
+          "total": 11,
+          "challenges": [
+            {
+              "name": "L3akCTF 2024 / xen",
+              "solved": false
+            },
+            {
+              "name": "K3RN3LCTF 2021 / Easy kernel is still kernel right?",
+              "solved": false
+            },
+            {
+              "name": "GACTF 2020 / easy_kernel",
+              "solved": false
+            },
+            {
+              "name": "ImaginaryCTF 2023 / window-of-opportunity",
+              "solved": false
+            },
+            {
+              "name": "zer0pts CTF 2022 / kRCE",
+              "solved": false
+            },
+            {
+              "name": "DEF CON CTF Qualifier 2026 / coalmine revenge",
+              "solved": false
+            },
+            {
+              "name": "bi0sCTF 2022 / k32",
+              "solved": false
+            },
+            {
+              "name": "SCTF 2023 / Sycrop",
+              "solved": false
+            },
+            {
+              "name": "BackdoorCTF 2025 / skernel",
+              "solved": false
+            },
+            {
+              "name": "DiceCTF 2025 Quals / oboe",
+              "solved": false
+            },
+            {
+              "name": "DownUnderCTF 2022 / pac (bonus: KPTI)",
+              "solved": false
+            }
+          ]
+        },
+        {
+          "name": "Lecture et écriture arbitraires : modprobe_path et consorts (Arbitrary Read/Write: modprobe_path and Friends)",
+          "solved": 0,
+          "total": 17,
+          "challenges": [
+            {
+              "name": "ASIS CTF Finals 2025 / KList",
+              "solved": false
+            },
+            {
+              "name": "SECCON Beginners CTF 2023 / driver4b",
+              "solved": false
+            },
+            {
+              "name": "TCP1P CTF 2023 / 💀",
+              "solved": false
+            },
+            {
+              "name": "SECCON Beginners CTF 2024 / kbuf",
+              "solved": false
+            },
+            {
+              "name": "NexHunt CTF 2025 / below",
+              "solved": false
+            },
+            {
+              "name": "3kCTF-2021 / echo",
+              "solved": false
+            },
+            {
+              "name": "BackdoorCTF 2021 / babyKernel",
+              "solved": false
+            },
+            {
+              "name": "LINE CTF 2021 / pprofile",
+              "solved": false
+            },
+            {
+              "name": "GrabCON CTF 2021 / Paas",
+              "solved": false
+            },
+            {
+              "name": "LINE CTF 2025 / Transmit",
+              "solved": false
+            },
+            {
+              "name": "M*CTF 2025 Quals / Procrasti nation",
+              "solved": false
+            },
+            {
+              "name": "TAMUctf 2022 / Shmeeky",
+              "solved": false
+            },
+            {
+              "name": "HKCERT CTF 2024 / Flipper Hero",
+              "solved": false
+            },
+            {
+              "name": "DownUnderCTF 2025 / backdoor",
+              "solved": false
+            },
+            {
+              "name": "TastelessCTF 2020 / yaknote",
+              "solved": false
+            },
+            {
+              "name": "corCTF 2023 / kcipher",
+              "solved": false
+            },
+            {
+              "name": "LINE CTF 2022 / ecrypt (fixed)",
+              "solved": false
+            }
+          ]
+        },
+        {
+          "name": "UAF sur le tas : récupérer des objets libérés (Heap UAF: Reclaiming Freed Objects)",
+          "solved": 0,
+          "total": 13,
+          "challenges": [
+            {
+              "name": "UIUCTF 2025 / Baby Kernel",
+              "solved": false
+            },
+            {
+              "name": "TSJ CTF 2022 / clipboard.ko",
+              "solved": false
+            },
+            {
+              "name": "N1CTF 2025 / ktou",
+              "solved": false
+            },
+            {
+              "name": "zer0pts CTF 2020 / meowmow",
+              "solved": false
+            },
+            {
+              "name": "Union CTF 2021 / nutty",
+              "solved": false
+            },
+            {
+              "name": "PatriotCTF 2025 / switchboard",
+              "solved": false
+            },
+            {
+              "name": "GACTF 2020 / forest",
+              "solved": false
+            },
+            {
+              "name": "TFC CTF 2025 / SLOTS",
+              "solved": false
+            },
+            {
+              "name": "CrewCTF 2022 / qKarachter",
+              "solved": false
+            },
+            {
+              "name": "Hack.lu CTF 2021 / Stonks Socket",
+              "solved": false
+            },
+            {
+              "name": "HITCON CTF 2020 / spark",
+              "solved": false
+            },
+            {
+              "name": "ASIS CTF Quals 2025 / File No!",
+              "solved": false
+            },
+            {
+              "name": "THJCC CTF 2026 / 僕と契約して、魔法少女になってよ！",
+              "solved": false
+            }
+          ]
+        },
+        {
+          "name": "Rouages de SLUB : empoisonnement de freelist et débordements de tas (SLUB Internals: Freelist Poisoning and Heap Overflows)",
+          "solved": 0,
+          "total": 7,
+          "challenges": [
+            {
+              "name": "TCP1P CTF 2024 / K-Revenge",
+              "solved": false
+            },
+            {
+              "name": "InCTF 2020 / lab9",
+              "solved": false
+            },
+            {
+              "name": "Bauhinia CTF 2023 / Kernpass",
+              "solved": false
+            },
+            {
+              "name": "ASIS CTF Quals 2020 / Shared House",
+              "solved": false
+            },
+            {
+              "name": "RCTF 2022 / game",
+              "solved": false
+            },
+            {
+              "name": "nullcon HackIM 2022 / ENO-Bank 2",
+              "solved": false
+            },
+            {
+              "name": "Azure Assassin Alliance CTF 2023 / easy netlink",
+              "solved": false
+            }
+          ]
+        },
+        {
+          "name": "Objets élastiques : msg_msg (Elastic Objects: msg_msg)",
+          "solved": 0,
+          "total": 4,
+          "challenges": [
+            {
+              "name": "HITCON CTF 2020 / atoms",
+              "solved": false
+            },
+            {
+              "name": "ASIS CTF Quals 2021 / Mini memo",
+              "solved": false
+            },
+            {
+              "name": "corCTF 2021 / Fire of Salvation",
+              "solved": false
+            },
+            {
+              "name": "corCTF 2021 / Wall of Perdition",
+              "solved": false
+            }
+          ]
+        },
+        {
+          "name": "pipe_buffer, Dirty Pipe et écrasements du cache de pages (pipe_buffer, Dirty Pipe and Page Cache Overwrites)",
+          "solved": 0,
+          "total": 15,
+          "challenges": [
+            {
+              "name": "b01lers CTF 2026 / throughthewall",
+              "solved": false
+            },
+            {
+              "name": "HITCON CTF 2023 Quals / Full Chain - Wall Rose",
+              "solved": false
+            },
+            {
+              "name": "TPCTF 2023 / core revenge",
+              "solved": false
+            },
+            {
+              "name": "MntcrlCTF 2026 / noName",
+              "solved": false
+            },
+            {
+              "name": "BackdoorCTF 2024 / Kuwu",
+              "solved": false
+            },
+            {
+              "name": "DownUnderCTF 2024 / Faulty Kernel",
+              "solved": false
+            },
+            {
+              "name": "IERAE CTF 2024 / free2free",
+              "solved": false
+            },
+            {
+              "name": "Codegate CTF 2025 Preliminary / pew",
+              "solved": false
+            },
+            {
+              "name": "THJCC CTF 2026 / Excalipipe",
+              "solved": false
+            },
+            {
+              "name": "D^3CTF 2026 / d3kbus",
+              "solved": false
+            },
+            {
+              "name": "D^3CTF 2026 / d3kbus-revenge",
+              "solved": false
+            },
+            {
+              "name": "UofTCTF 2026 / uprobe",
+              "solved": false
+            },
+            {
+              "name": "LA CTF 2025 / messenger",
+              "solved": false
+            },
+            {
+              "name": "N1CTF 2023 / n1sub",
+              "solved": false
+            },
+            {
+              "name": "hxp CTF 2021 / trusty user diary",
+              "solved": false
+            }
+          ]
+        },
+        {
+          "name": "Situations de compétition : double fetch, userfaultfd et FUSE (Races: Double Fetch, userfaultfd and FUSE)",
+          "solved": 0,
+          "total": 14,
+          "challenges": [
+            {
+              "name": "KITCTFCTF 2022 / SYS_jail",
+              "solved": false
+            },
+            {
+              "name": "PatriotCTF 2024 / DirtyFetch",
+              "solved": false
+            },
+            {
+              "name": "TSG CTF 2021 / lkgit",
+              "solved": false
+            },
+            {
+              "name": "3kCTF-2021 / klibrary",
+              "solved": false
+            },
+            {
+              "name": "DiceCTF 2021 / hashbrown",
+              "solved": false
+            },
+            {
+              "name": "SUSCTF 2022 / kqueue's revenge",
+              "solved": false
+            },
+            {
+              "name": "SCTF 2024 / kno_puts revenge",
+              "solved": false
+            },
+            {
+              "name": "BackdoorCTF 2023 / EmpDB",
+              "solved": false
+            },
+            {
+              "name": "Securinets CTF Quals 2022 / xblob",
+              "solved": false
+            },
+            {
+              "name": "SECCON 2020 Online CTF / kstack",
+              "solved": false
+            },
+            {
+              "name": "InCTF 2021 / MultiStorage",
+              "solved": false
+            },
+            {
+              "name": "KalmarCTF 2025 / decore",
+              "solved": false
+            },
+            {
+              "name": "TRX CTF 2026 / krwd",
+              "solved": false
+            },
+            {
+              "name": "KalmarCTF 2026 / faulty",
+              "solved": false
+            }
+          ]
+        },
+        {
+          "name": "Attaques cross-cache (Cross-Cache Attacks)",
+          "solved": 0,
+          "total": 8,
+          "challenges": [
+            {
+              "name": "D^3CTF 2025 / d3kheap2",
+              "solved": false
+            },
+            {
+              "name": "bi0sCTF 2024 / palindromatic",
+              "solved": false
+            },
+            {
+              "name": "D^3CTF 2026 / d3kheap2pro-revenge",
+              "solved": false
+            },
+            {
+              "name": "Full Weak Engineer CTF 2025 / cknote",
+              "solved": false
+            },
+            {
+              "name": "corCTF 2022 / Cache of Castaways",
+              "solved": false
+            },
+            {
+              "name": "bi0sCTF 2025 / Kernel-Mailinglists",
+              "solved": false
+            },
+            {
+              "name": "CrewCTF 2025 / barelyontime",
+              "solved": false
+            },
+            {
+              "name": "DiceCTF 2026 Quals / cornelslop",
+              "solved": false
+            }
+          ]
+        },
+        {
+          "name": "Primitives au niveau des pages : Dirty Pagetable et mappages périmés (Page-Level Primitives: Dirty Pagetable and Stale Mappings)",
+          "solved": 0,
+          "total": 13,
+          "challenges": [
+            {
+              "name": "0xFUN CTF 2026 / Phantom",
+              "solved": false
+            },
+            {
+              "name": "Codegate CTF 2024 Preliminary / PhysicalTest",
+              "solved": false
+            },
+            {
+              "name": "R3CTF 2026 / r3map",
+              "solved": false
+            },
+            {
+              "name": "BackdoorCTF 2025 / vibe-kode",
+              "solved": false
+            },
+            {
+              "name": "TRX CTF 2025 / /dev/mem",
+              "solved": false
+            },
+            {
+              "name": "D^3CTF 2025 / d3kshrm",
+              "solved": false
+            },
+            {
+              "name": "m0leCon CTF 2023 Finals / keasy",
+              "solved": false
+            },
+            {
+              "name": "L3HCTF 2024 / kpid",
+              "solved": false
+            },
+            {
+              "name": "N1CTF 2024 / heap_master",
+              "solved": false
+            },
+            {
+              "name": "N1CTF 2022 / File",
+              "solved": false
+            },
+            {
+              "name": "N1CTF 2022 / Praymoon",
+              "solved": false
+            },
+            {
+              "name": "tkbctf5 / Hungry Goats",
+              "solved": false
+            },
+            {
+              "name": "WannaGame Championship 2025 / Johnny Sins",
+              "solved": false
+            }
+          ]
+        },
+        {
+          "name": "Inversions de bits, tables de pages et mécanismes de privilèges x86 (Bit Flips, Page Tables and x86 Privilege Machinery)",
+          "solved": 0,
+          "total": 13,
+          "challenges": [
+            {
+              "name": "smileyCTF 2025 / blargh",
+              "solved": false
+            },
+            {
+              "name": "Midnight Sun CTF 2021 Quals / Brohammer",
+              "solved": false
+            },
+            {
+              "name": "Circle City Con CTF 2021 / sockcamp",
+              "solved": false
+            },
+            {
+              "name": "cr3 CTF 2024 / mov-cr3",
+              "solved": false
+            },
+            {
+              "name": "BITSCTF 2026 / Promotion",
+              "solved": false
+            },
+            {
+              "name": "DEF CON CTF Qualifier 2026 / gitvfs",
+              "solved": false
+            },
+            {
+              "name": "MaltaCTF 2025 Quals / Write Flag Where",
+              "solved": false
+            },
+            {
+              "name": "zer0pts CTF 2023 / flipper",
+              "solved": false
+            },
+            {
+              "name": "KalmarCTF 2024 / msrable",
+              "solved": false
+            },
+            {
+              "name": "SCTF 2023 / Sycrpg",
+              "solved": false
+            },
+            {
+              "name": "hxp CTF 2022 / one_byte",
+              "solved": false
+            },
+            {
+              "name": "TRX CTF 2025 / 🍼🤏 (baby smallest)",
+              "solved": false
+            },
+            {
+              "name": "TRX CTF 2026 / 🍼🤏🤏 revenge",
+              "solved": false
+            }
+          ]
+        },
+        {
+          "name": "eBPF, JIT et interpréteurs dans le noyau (eBPF, JITs and In-Kernel Interpreters)",
+          "solved": 0,
+          "total": 11,
+          "challenges": [
+            {
+              "name": "UIUCTF 2024 / Syscalls 2",
+              "solved": false
+            },
+            {
+              "name": "CTF@AC26 Quals / Event Horizon",
+              "solved": false
+            },
+            {
+              "name": "Google CTF 2021 / EBPF",
+              "solved": false
+            },
+            {
+              "name": "UofTCTF 2026 / extended-eBPF",
+              "solved": false
+            },
+            {
+              "name": "SECCON CTF 2021 / kone_gadget",
+              "solved": false
+            },
+            {
+              "name": "SECCON CTF 2022 Quals / babypf",
+              "solved": false
+            },
+            {
+              "name": "MaltaCTF 2025 Quals / secure-dwarf",
+              "solved": false
+            },
+            {
+              "name": "DownUnderCTF 2022 / just-in-kernel",
+              "solved": false
+            },
+            {
+              "name": "DownUnderCTF 2025 / Rolling Around",
+              "solved": false
+            },
+            {
+              "name": "ToH CTF 2025 / kRWX",
+              "solved": false
+            },
+            {
+              "name": "WannaGame Championship 2025 / Matrix",
+              "solved": false
+            }
+          ]
+        },
+        {
+          "name": "Épreuve finale : noyaux durcis et noyaux réels (Capstone: Hardened and Real-World Kernels)",
           "solved": 0,
           "total": 7,
           "challenges": [
